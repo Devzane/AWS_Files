@@ -1,0 +1,17 @@
+Temperature and Top_p Parameters Explanation
+
+Temperature:
+- Controls the randomness of AI responses
+- Lower values (0.1-0.3): More deterministic, focused responses
+- Higher values (0.7-1.0): More creative, diverse responses
+- Range: 0.0 to 1.0
+
+Top_p (Nucleus Sampling):
+- Controls the diversity of token selection
+- Lower values (0.1-0.3): Considers only most probable tokens
+- Higher values (0.7-1.0): Considers wider range of tokens
+- Range: 0.0 to 1.0
+
+In our Bedrock application:
+- Temperature: Controls how creative the heavy machinery responses are
+- Top_p: Ensures responses stay relevant to machinery topics
